@@ -12,7 +12,7 @@
 //
 // Set NC_DEBUG to 1 to write "[NoClutter]" lines to darkscript.log.
 
-const NC_DEBUG = 1;
+const NC_DEBUG = 0;
 const NC_MOVE = 1;       // FrobInfo world action bit: pick up / move
 const NC_JUNK = 0;       // InvType value for Junk
 

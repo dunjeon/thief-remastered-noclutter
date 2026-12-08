@@ -49,7 +49,7 @@ Archetype data came from dark.gam (`P$FrobInfo`, `P$InvType`, `L$MetaProp` where
 priority 0 is the archetype parent; `P$SymName` strings have a u32 length prefix).
 
 ## Status
-v0.1, 2026-12-08: built, not yet tested in game.
+v0.1, 2026-12-08: tested in game by the user; 138 clutter objects blocked, no script errors.
 
 ## License
 MIT, see [LICENSE](LICENSE).
