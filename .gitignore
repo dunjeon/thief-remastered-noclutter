@@ -3,4 +3,6 @@ build/
 dist/
 __pycache__/
 *.pyc
-workshop/build/
+
+# Steam Workshop upload tooling - local only, not published
+workshop/

@@ -25,8 +25,6 @@ can't load Workshop mods yet, so the Workshop page explains how to copy the file
 - `build.sh [install]`: packs `build/noclutter.kpf` (stored zip) and copies it to `<game>/mods/`.
 - `release.sh`: makes `dist/NoClutter-v<version>.zip` (the .kpf, installers from `release/`, INSTALL.txt, LICENSE).
 - `release/installer/`: `install.ps1` (Windows, run by INSTALL.bat) and `install.py` (Linux), same logic.
-- `workshop/`: Steam Workshop upload (`upload.sh <steam-login> [visibility] [note]`; ships only the .kpf,
-  never the installers), description, `make_preview.py` for `preview.png` and `src/modimage.png`.
 
 ## Building from source
 Needs Python 3. `./build.sh install` (Linux) packs `src/` into `build/noclutter.kpf` and copies it to
