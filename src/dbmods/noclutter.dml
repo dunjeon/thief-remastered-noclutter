@@ -1,0 +1,17 @@
+DML1
+
+// No Clutter Pickup: clutter that can't go into inventory can't be picked up.
+// Script lives in sq_scripts/noclutter.nut; it decides per object.
+
+#script "Squirrel"
+
+CreateArch "MetaProperty" "NoClutterScript"
+{
+   +ObjProp "Scripts"
+   {
+      "Script 0" "NoClutter"
+      "Don't Inherit" FALSE
+   }
+}
+
++MetaProp "physical" "NoClutterScript"
