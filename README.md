@@ -15,7 +15,8 @@ Lost City masks), anything a mission objective asks for, crates and bodies.
    it to `mod_path` in `cam_mod.ini` (backup kept as `cam_mod.ini.bak-noclutter`).
 
 To remove it: `UNINSTALL.bat` / `./uninstall_linux.sh`. Manual steps are in the zip's `INSTALL.txt`.
-Not on the Steam Workshop.
+Also on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852963112) (the game
+can't load Workshop mods yet, so the Workshop page explains how to copy the file in by hand).
 
 ## Files
 - `src/dbmods/noclutter.dml`: puts the `NoClutter` script on every `physical` object via the
@@ -24,6 +25,8 @@ Not on the Steam Workshop.
 - `build.sh [install]`: packs `build/noclutter.kpf` (stored zip) and copies it to `<game>/mods/`.
 - `release.sh`: makes `dist/NoClutter-v<version>.zip` (the .kpf, installers from `release/`, INSTALL.txt, LICENSE).
 - `release/installer/`: `install.ps1` (Windows, run by INSTALL.bat) and `install.py` (Linux), same logic.
+- `workshop/`: Steam Workshop upload (`upload.sh <steam-login> [visibility] [note]`; ships only the .kpf,
+  never the installers), description, `make_preview.py` for `preview.png` and `src/modimage.png`.
 
 ## Building from source
 Needs Python 3. `./build.sh install` (Linux) packs `src/` into `build/noclutter.kpf` and copies it to
@@ -50,6 +53,7 @@ priority 0 is the archetype parent; `P$SymName` strings have a u32 length prefix
 
 ## Status
 v0.1, 2026-12-08: tested in game by the user; 138 clutter objects blocked, no script errors.
+Released on GitHub and the Steam Workshop (id 3852963112) 2026-12-08.
 
 ## License
 MIT, see [LICENSE](LICENSE).
