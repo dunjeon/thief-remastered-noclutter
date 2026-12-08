@@ -1,1 +1,5 @@
+# Build output (./build.sh, ./release.sh) - shipped as a release zip instead
 build/
+dist/
+__pycache__/
+*.pyc
